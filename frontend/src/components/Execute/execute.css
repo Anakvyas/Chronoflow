@@ -1,0 +1,9 @@
+.execute-button{
+    background-color:#7349c3ff;
+    box-shadow:0vmax;
+    font: 1em sans-serif;
+}
+.execute-button:hover{
+    cursor: pointer;
+    background-color: rgb(105, 56, 197);
+}

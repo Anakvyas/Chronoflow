@@ -1,0 +1,36 @@
+.workspace-container {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    width: 90%;
+    position: relative;
+    margin: 1rem;
+    box-sizing: content-box;
+}
+.node {
+  border: 2px solid transparent;
+  user-select: none;
+}
+
+@keyframes glowPulse {
+  0% {
+    box-shadow: 0 0 6px rgba(255, 0, 0, 0.4);
+  }
+  50% {
+    box-shadow:
+      0 0 12px rgba(255, 0, 0, 0.8),
+      0 0 24px rgba(255, 0, 0, 0.5);
+  }
+  100% {
+    box-shadow: 0 0 3px rgba(255, 0, 0, 0.4);
+  }
+}
+
+.node.active {
+  border: 1px solid red;
+  animation: glowPulse 1.5s ease-in-out infinite;
+  transform: scale(1.01);
+}
